@@ -1,0 +1,64 @@
+{
+  "last_updated": "2025-10-04T18:00:00Z",
+  "version": "1.0",
+  "cache_data": {
+    "emergency_contacts": {
+      "fire": "101",
+      "police": "100", 
+      "ambulance": "108",
+      "chennai_corporation": "1913",
+      "metro_water": "044-45671200",
+      "electricity": "94987-94987"
+    },
+    "frequently_asked": {
+      "garbage_collection": {
+        "question": "When is garbage collected in my area?",
+        "answer": "Garbage is collected daily between 6 AM - 12 PM. Contact 1913 for specific area timings.",
+        "department": "Solid Waste Management",
+        "contact": "1913"
+      },
+      "water_supply": {
+        "question": "How to report water supply issues?",
+        "answer": "Call Metro Water at 044-45671200 or register online at chennaimetrowater.gov.in",
+        "department": "Chennai Metro Water",
+        "contact": "044-45671200"
+      },
+      "property_tax": {
+        "question": "How to pay property tax online?",
+        "answer": "Visit chennaicorporation.gov.in/propertytax and pay using net banking or cards.",
+        "department": "Revenue Department", 
+        "contact": "044-25619515"
+      },
+      "birth_certificate": {
+        "question": "How to get birth certificate?",
+        "answer": "Apply online at tnreginet.gov.in or visit Registrar office with required documents.",
+        "department": "Revenue Department",
+        "contact": "044-25619515"
+      }
+    },
+    "ward_contacts": {
+      "total_wards": 200,
+      "zones": 15,
+      "sample_contacts": {
+        "ward_110": {
+          "officer": "Mr. Kumar",
+          "phone": "9444123456",
+          "zone": 7,
+          "areas": ["T.Nagar", "Panagal Park"]
+        },
+        "ward_85": {
+          "officer": "Ms. Priya", 
+          "phone": "9444234567",
+          "zone": 5,
+          "areas": ["Adyar", "Kasturibai Nagar"]
+        }
+      }
+    },
+    "office_timings": {
+      "corporation_offices": "10:00 AM - 5:00 PM (Mon-Fri)",
+      "zone_offices": "9:30 AM - 5:30 PM (Mon-Sat)",
+      "metro_water": "9:30 AM - 5:30 PM (Mon-Fri)",
+      "saturday_timings": "10:00 AM - 1:00 PM (Selected offices)"
+    }
+  }
+}

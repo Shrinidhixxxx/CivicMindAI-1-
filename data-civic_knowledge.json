@@ -1,0 +1,186 @@
+{
+  "knowledge_base": {
+    "departments": {
+      "solid_waste_management": {
+        "name": "Solid Waste Management Department",
+        "head": "Chief Engineer (SWM)",
+        "contact": "1913",
+        "services": [
+          "Daily garbage collection",
+          "Waste segregation",
+          "Composting programs", 
+          "Recycling initiatives",
+          "Street sweeping",
+          "Public toilet maintenance"
+        ],
+        "zones": 15,
+        "contractors": ["Ramky Enviro Engineers", "IL&FS", "Neel Metal Fanalca"],
+        "collection_timings": "6:00 AM - 12:00 PM daily",
+        "complaints": "File at chennaicorporation.gov.in or call 1913"
+      },
+      "water_supply": {
+        "name": "Chennai Metro Water Supply & Sewerage Board",
+        "head": "Managing Director, CMWSSB",
+        "contact": "044-45671200",
+        "services": [
+          "Water supply",
+          "New water connections",
+          "Water billing",
+          "Quality testing",
+          "Sewerage maintenance",
+          "Pipeline repairs"
+        ],
+        "coverage_area": "426 sq km",
+        "water_sources": ["Veeranam Lake", "Krishna River", "Desalination Plants"],
+        "daily_supply": "830 MLD",
+        "emergency_contact": "044-25619417"
+      },
+      "revenue_department": {
+        "name": "Revenue Department",
+        "head": "Commissioner of Revenue",
+        "contact": "044-25619515",
+        "services": [
+          "Property tax assessment",
+          "Birth certificate",
+          "Death certificate", 
+          "Marriage certificate",
+          "Trade license",
+          "Building permits"
+        ],
+        "online_portal": "chennaicorporation.gov.in",
+        "property_assessments": 1200000,
+        "tax_collection": "Half-yearly (Apr 30, Oct 31)"
+      },
+      "electricity_board": {
+        "name": "Tamil Nadu Electricity Board (TNEB)",
+        "head": "Chief Engineer, Chennai Circle",
+        "contact": "94987-94987",
+        "services": [
+          "Power supply",
+          "New EB connections", 
+          "Streetlight maintenance",
+          "Electricity billing",
+          "Transformer repairs",
+          "Power outage resolution"
+        ],
+        "divisions": 8,
+        "substations": 245,
+        "complaint_portal": "tnebnet.org"
+      }
+    },
+    "civic_processes": {
+      "birth_certificate": {
+        "department": "Revenue Department",
+        "required_documents": [
+          "Hospital discharge summary",
+          "Parent's Aadhaar card",
+          "Address proof",
+          "Marriage certificate of parents"
+        ],
+        "process_steps": [
+          "Collect application form",
+          "Submit with documents",
+          "Pay fee (₹10)",
+          "Get receipt",
+          "Collect certificate in 7 days"
+        ],
+        "online_portal": "tnreginet.gov.in",
+        "fee": "₹10 for first copy, ₹5 for additional copies",
+        "processing_time": "7 working days"
+      },
+      "property_tax_payment": {
+        "department": "Revenue Department", 
+        "payment_methods": [
+          "Online - chennaicorporation.gov.in/propertytax",
+          "Bank payment at authorized branches",
+          "Direct payment at Corporation offices",
+          "CSC centers"
+        ],
+        "due_dates": "Half-yearly - April 30 and October 31",
+        "penalty": "1% per month for delayed payment",
+        "rebate": "5% discount for advance payment",
+        "helpline": "044-25619515"
+      },
+      "new_water_connection": {
+        "department": "Chennai Metro Water",
+        "required_documents": [
+          "Application form",
+          "Property tax receipt",
+          "Building plan approval",
+          "Identity proof",
+          "Address proof"
+        ],
+        "process_steps": [
+          "Submit application with documents",
+          "Site inspection by engineer", 
+          "Get estimate and pay fees",
+          "Schedule connection work",
+          "Get meter installed"
+        ],
+        "fees": "₹1000-5000 based on pipe size",
+        "processing_time": "15-30 days",
+        "contact": "044-45671200"
+      }
+    },
+    "emergency_procedures": {
+      "fire_emergency": {
+        "primary_contact": "101",
+        "procedure": [
+          "Call 101 immediately",
+          "Provide exact location",
+          "Evacuate the area",
+          "Do not use elevators",
+          "Wait for fire services"
+        ],
+        "fire_stations": 32,
+        "response_time": "8-12 minutes average"
+      },
+      "medical_emergency": {
+        "primary_contact": "108", 
+        "procedure": [
+          "Call 108 for ambulance",
+          "Provide patient condition",
+          "Give exact address",
+          "Keep patient stable",
+          "Prepare necessary documents"
+        ],
+        "hospitals": [
+          "Government General Hospital - 044-25305000",
+          "Stanley Medical College - 044-25281341",
+          "Rajiv Gandhi Government Hospital - 044-22359090"
+        ]
+      },
+      "police_emergency": {
+        "primary_contact": "100",
+        "specialized_numbers": {
+          "traffic_police": "044-28447777",
+          "women_helpline": "1091", 
+          "child_helpline": "1098",
+          "cyber_crime": "155620"
+        }
+      }
+    },
+    "government_schemes": {
+      "kudimaramathu": {
+        "name": "Kudimaramathu Scheme",
+        "description": "Traditional water conservation and restoration program",
+        "eligibility": "Village panchayats and farmer groups",
+        "benefits": "Tank restoration, water harvesting structures",
+        "application": "Apply through District Collector office",
+        "contact": "044-25619000"
+      },
+      "smart_city_chennai": {
+        "name": "Smart Cities Mission - Chennai",
+        "components": [
+          "Intelligent traffic management",
+          "Smart water management", 
+          "Digital governance",
+          "Urban mobility",
+          "Waste management automation"
+        ],
+        "budget": "₹2,505 crore",
+        "portal": "smartcitychennai.in"
+      }
+    }
+  }
+}
